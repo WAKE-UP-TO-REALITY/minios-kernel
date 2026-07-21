@@ -1,0 +1,6 @@
+*.bin
+*.swp
+*.o
+tags
+minios
+*.dis
